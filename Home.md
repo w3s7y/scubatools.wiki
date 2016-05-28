@@ -5,8 +5,8 @@ This python project aims to provide tools to aid dive planning, such as:
 * MOD & EAD calculators for Nitrox/Trimix
 * Rebreather specific calculators (Percent O2 in loop etc.)
 
-## Metric and Imperial measurements
+#### Metric and Imperial measurements
 Currently, the project only supports Metric (Pressure in BAR, depth in meters).  There is an open issue for adding imperial support.
 
-## Development Environment
+#### Development Environment
 This project is currently developed on Python 3.5 (32bit) running on a Windows 7 (x86-64) OS.
